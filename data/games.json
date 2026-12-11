@@ -2,7 +2,7 @@
   "meta": {
     "name": "Guild of Gaming - Board Game Inventory",
     "source": "discord messages, in-person photos (incomplete)",
-    "lastUpdated": "2026-11-06"
+    "lastUpdated": "2026-12-11"
   },
   "categories": [
     {
@@ -1998,6 +1998,28 @@
       },
       "complexity": 2.1,
       "description": "Cyber-mutant kaiju battle it out in a radioactive wasteland of weird."
+    },
+    {
+      "id": "sounds-fishy",
+      "title": "Sounds Fishy",
+      "bggId": 359893,
+      "emoji": "🐟",
+      "categories": [
+        "social-deduction",
+        "party"
+      ],
+      "players": {
+        "min": 4,
+        "max": 10
+      },
+      "minAge": 10,
+      "playtimeMinutes": {
+        "min": 15,
+        "max": 30
+      },
+      "description": "One player knows the real answer to a trivia question, the rest make up fishy fakes. Can you spot the truth?",
+      "expansions": [],
+      "notes": null
     }
   ]
 }
